@@ -12,6 +12,7 @@ import {
 
 import "dynamic-global-wallet/ethereum";
 import "dynamic-global-wallet/solana";
+import "@sophon-labs/account-eip6963/mainnet";
 
 const config = createConfig(
   getDefaultConfig({
