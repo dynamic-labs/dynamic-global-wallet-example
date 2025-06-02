@@ -16,6 +16,7 @@
     "react-dom": "^18.3.1",
     "viem": "2.x",
     "wagmi": "^2.14.9",
+    "@sophon-labs/account-eip6963": "^1.2.1",
     "dynamic-global-wallet": "workspace:*"
   },
   "devDependencies": {
