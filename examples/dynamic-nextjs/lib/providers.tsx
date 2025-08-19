@@ -9,7 +9,7 @@ export default function Providers({ children }: { children: React.ReactNode }) {
     <DynamicContextProvider
       theme="auto"
       settings={{
-        environmentId: "2762a57b-faa4-41ce-9f16-abff9300e2c9",
+        environmentId: "f981dab3-486c-4fd9-8e35-0a3cc32f263d",
         walletConnectors: [EthereumWalletConnectors, SolanaWalletConnectors],
       }}
     >
