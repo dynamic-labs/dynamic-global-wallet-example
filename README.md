@@ -29,8 +29,8 @@ packages/dynamic-global-wallet/src/lib/config.ts
 To integrate the Dynamic Global Wallet in your project, simply add these two lines to your `main.ts`:
 
 ```typescript
-import "<your-package-name>/eip6963";
-import "<your-package-name>/solana-standard";
+import "<your-package-name>/ethereum";
+import "<your-package-name>/solana";
 ```
 
 ## 🚀 Getting Started
